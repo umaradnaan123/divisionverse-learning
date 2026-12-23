@@ -14,6 +14,7 @@ import {
 import { solveDivisionInput } from '../utils/divisionEngine';
 import { PageHead } from '../components/PageHead';
 import { useProgress } from '../context/ProgressContext';
+import { trackEvent } from '../utils/analytics';
 import { FOOD_THEMES, FoodObjectSvg, type FoodThemeId } from '../components/FoodObjectSvg';
 import { AnimatedDivisionStage } from '../components/AnimatedDivisionStage';
 
@@ -38,6 +39,8 @@ export const PlaygroundPage: React.FC = () => {
   const handleLearnDivision = (e?: React.FormEvent) => {
     if (e) e.preventDefault();
     setSubmittedPair({ a: dividendInput, b: divisorInput });
+    trackEvent('division_calculation', { theme: themeId });
+    trackEvent('animation_started', { theme: themeId });
     setActiveStepIdx(0);
     setUserQuotient('');
     setUserRemainder('');
