@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://divisionverse.app/sitemap.xml
+Sitemap: https://umaradnaan123.github.io/divisionverse-learning/sitemap.xml

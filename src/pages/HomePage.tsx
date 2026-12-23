@@ -251,6 +251,98 @@ export const HomePage: React.FC = () => {
 
       {/* Piggy Bank Learning Technique */}
       <PiggyBankDemo />
+
+      {/* Educational Guide & Worked Examples for SEO and Beginners */}
+      <section className="glass-card rounded-3xl border border-slate-200/80 dark:border-slate-800 p-6 sm:p-8 space-y-8">
+        <div className="space-y-2">
+          <h2 className="text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white">
+            Learn Division Step by Step with Visual Examples
+          </h2>
+          <p className="text-slate-600 dark:text-slate-300 text-sm sm:text-base leading-relaxed">
+            Division is simply <strong>equal sharing</strong>. Instead of memorizing dry formulas,
+            DivisionVerse helps students, parents, and teachers visualize division using
+            chocolates, cakes, pizza slices, fruits, candies, and coins.
+          </p>
+        </div>
+
+        <div className="grid md:grid-cols-2 gap-6">
+          <div className="p-5 rounded-2xl bg-white/80 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 space-y-2">
+            <h3 className="font-extrabold text-lg text-slate-900 dark:text-white">
+              Division Using Chocolates &amp; Cakes
+            </h3>
+            <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <strong>Example 1: 12 ÷ 3 = 4</strong> — If 12 chocolates are shared equally among 3
+              children, each child receives 4 chocolates.
+            </p>
+            <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <strong>Example 2: 24 ÷ 6 = 4</strong> — If a cake is cut into 24 slices for 6
+              plates, each plate gets 4 slices.
+            </p>
+            <Link
+              to="/playground"
+              className="inline-flex items-center gap-1 text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline pt-1"
+            >
+              Try this in the Animated Division Playground →
+            </Link>
+          </div>
+
+          <div className="p-5 rounded-2xl bg-white/80 dark:bg-slate-900/70 border border-slate-200 dark:border-slate-800 space-y-2">
+            <h3 className="font-extrabold text-lg text-slate-900 dark:text-white">
+              Division Tricks &amp; Remainders
+            </h3>
+            <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <strong>Example 3: 100 ÷ 5 = 20</strong> — Using the ÷5 trick, double 100 to 200 and
+              divide by 10 to get 20 instantly.
+            </p>
+            <p className="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
+              <strong>Example 4: 157 ÷ 5 = 31 remainder 2</strong> — 5 × 31 = 155, leaving 2 items
+              left over outside the groups.
+            </p>
+            <Link
+              to="/tricks"
+              className="inline-flex items-center gap-1 text-xs font-bold text-purple-600 dark:text-purple-400 hover:underline pt-1"
+            >
+              Explore all 10 Easy Division Tricks →
+            </Link>
+          </div>
+        </div>
+
+        <div className="grid sm:grid-cols-3 gap-4 pt-2">
+          <Link
+            to="/learn"
+            className="p-4 rounded-2xl bg-blue-50/80 dark:bg-blue-900/20 border border-blue-200/70 dark:border-blue-800/50 hover:border-blue-400 transition-colors"
+          >
+            <div className="font-extrabold text-sm text-blue-900 dark:text-blue-200">
+              10 Beginner-to-Advanced Lessons
+            </div>
+            <p className="text-xs text-blue-700 dark:text-blue-300 mt-1">
+              Start from zero and master short division, long division, decimals, and fractions.
+            </p>
+          </Link>
+          <Link
+            to="/long-division"
+            className="p-4 rounded-2xl bg-purple-50/80 dark:bg-purple-900/20 border border-purple-200/70 dark:border-purple-800/50 hover:border-purple-400 transition-colors"
+          >
+            <div className="font-extrabold text-sm text-purple-900 dark:text-purple-200">
+              Long Division Step by Step
+            </div>
+            <p className="text-xs text-purple-700 dark:text-purple-300 mt-1">
+              Practice Divide, Multiply, Subtract, Bring Down, and Repeat with live hints.
+            </p>
+          </Link>
+          <Link
+            to="/practice"
+            className="p-4 rounded-2xl bg-emerald-50/80 dark:bg-emerald-900/20 border border-emerald-200/70 dark:border-emerald-800/50 hover:border-emerald-400 transition-colors"
+          >
+            <div className="font-extrabold text-sm text-emerald-900 dark:text-emerald-200">
+              Free Online Division Practice
+            </div>
+            <p className="text-xs text-emerald-700 dark:text-emerald-300 mt-1">
+              Solve beginner, intermediate, and advanced problems with instant explanations.
+            </p>
+          </Link>
+        </div>
+      </section>
     </div>
   );
 };
