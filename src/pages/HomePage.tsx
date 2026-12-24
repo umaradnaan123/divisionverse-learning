@@ -33,8 +33,8 @@ export const HomePage: React.FC = () => {
   return (
     <div className="space-y-12">
       <PageHead
-        title="Learn Division Online – Free Interactive Division Calculator | DivisionVerse"
-        description="Learn division easily with DivisionVerse! Use free interactive division tools, animated chocolates, cakes, and step-by-step examples to master division."
+        title="Learn Division Online | Free Practice & Calculator – DivisionVerse"
+        description="Learn division step by step with free interactive examples. Practice long division and remainders using fun chocolate, cake, and pizza animations."
         canonicalPath="/"
       />
 
