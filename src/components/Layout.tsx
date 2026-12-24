@@ -45,9 +45,11 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
       <header className="sticky top-0 z-40 border-b border-slate-200/70 dark:border-slate-800/80 glass-card">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
           <Link to="/" className="flex items-center gap-2.5 shrink-0">
-            <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-blue-600 to-purple-600 text-white flex items-center justify-center shadow-lg shadow-blue-500/25 font-extrabold text-xl">
-              ÷
-            </div>
+            <img
+              src={`${import.meta.env.BASE_URL}divisionverse-logo.svg`}
+              alt="DivisionVerse logo"
+              className="w-10 h-10 rounded-xl shadow-lg shadow-blue-500/25"
+            />
             <div>
               <span className="font-extrabold text-lg tracking-tight bg-gradient-to-r from-blue-600 to-purple-600 dark:from-blue-400 dark:to-purple-400 bg-clip-text text-transparent">
                 DivisionVerse

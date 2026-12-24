@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#EEF2FF" />
+      <stop offset="100%" stop-color="#F5F3FF" />
+    </linearGradient>
+    <linearGradient id="badge" x1="0" y1="0" x2="160" y2="160" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB" />
+      <stop offset="100%" stop-color="#7C3AED" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <rect x="90" y="135" width="140" height="140" rx="34" fill="url(#badge)" />
+  <circle cx="160" cy="175" r="12" fill="#FACC15" />
+  <rect x="120" y="199" width="80" height="14" rx="7" fill="#FFFFFF" />
+  <circle cx="160" cy="237" r="12" fill="#FACC15" />
+  <text x="265" y="195" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="64" font-weight="800" fill="#0F172A">DivisionVerse</text>
+  <text x="265" y="255" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="34" font-weight="700" fill="#2563EB">Learn Division Online</text>
+  <text x="90" y="365" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="28" font-weight="500" fill="#334155">Interactive Mathematics Learning with Animated Chocolates, Cakes &amp; Pizzas</text>
+  <rect x="90" y="425" width="290" height="64" rx="18" fill="#2563EB" />
+  <text x="130" y="466" font-family="Plus Jakarta Sans, Arial, sans-serif" font-size="24" font-weight="700" fill="#FFFFFF">Free Practice &amp; Calculator</text>
+</svg>
